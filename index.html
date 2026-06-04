@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveSafe AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <nav>
+
+        <h2 class="logo">DriveSafe AI</h2>
+
+        <ul class="nav-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+    </nav>
+
+    <div class="hero">
+
+        <h1>Drive Smarter. Drive Safer.</h1>
+
+        <p>
+            AI-powered driver monitoring system that
+            detects fatigue and helps prevent accidents.
+        </p>
+
+        <button>Get Started</button>
+
+    </div>
+
+</header>
+
+<!-- FEATURES -->
+
+<section id="features" class="features hidden">
+
+    <h2>Features</h2>
+
+    <div class="feature-grid">
+
+        <div class="card">
+            <div class="icon">🚗</div>
+            <h3>Real-Time Detection</h3>
+            <p>Detects drowsiness instantly using AI.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🔔</div>
+            <h3>Audio Alerts</h3>
+            <p>Warns drivers before dangerous situations.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚡</div>
+            <h3>Easy Integration</h3>
+            <p>Works with cameras and embedded systems.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats hidden">
+
+    <div>
+        <h2>10K+</h2>
+        <p>Drivers Protected</p>
+    </div>
+
+    <div>
+        <h2>99%</h2>
+        <p>Detection Accuracy</p>
+    </div>
+
+    <div>
+        <h2>24/7</h2>
+        <p>Monitoring</p>
+    </div>
+
+</section>
+
+<!-- PRICING -->
+
+<section id="pricing" class="hidden">
+
+    <h2>Pricing</h2>
+
+    <div class="pricing-container">
+
+        <div class="price-card">
+
+            <h3>Starter</h3>
+
+            <h1>$19</h1>
+
+            <p>/month</p>
+
+            <ul>
+                <li>Basic Detection</li>
+                <li>Email Alerts</li>
+                <li>1 Vehicle</li>
+            </ul>
+
+            <button>Choose Plan</button>
+
+        </div>
+
+        <div class="price-card featured">
+
+            <h3>Professional</h3>
+
+            <h1>$49</h1>
+
+            <p>/month</p>
+
+            <ul>
+                <li>AI Detection</li>
+                <li>Real-Time Alerts</li>
+                <li>10 Vehicles</li>
+            </ul>
+
+            <button>Choose Plan</button>
+
+        </div>
+
+        <div class="price-card">
+
+            <h3>Enterprise</h3>
+
+            <h1>$99</h1>
+
+            <p>/month</p>
+
+            <ul>
+                <li>Unlimited Vehicles</li>
+                <li>Analytics Dashboard</li>
+                <li>Priority Support</li>
+            </ul>
+
+            <button>Choose Plan</button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section id="reviews" class="testimonials hidden">
+
+    <h2>Testimonials</h2>
+
+    <div class="testimonial-container">
+
+        <div class="testimonial">
+            <p>
+                "Amazing technology. Improved our fleet safety."
+            </p>
+            <h4>- Fleet Manager</h4>
+        </div>
+
+        <div class="testimonial">
+            <p>
+                "Easy to use and highly accurate."
+            </p>
+            <h4>- Transport Company</h4>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer id="contact">
+
+    <h3>DriveSafe AI</h3>
+
+    <p>info@drivesafeai.com</p>
+
+    <p>© 2026 All Rights Reserved</p>
+
+</footer>
+
+<script>
+
+/* MOBILE MENU */
+
+const hamburger =
+document.querySelector(".hamburger");
+
+const navLinks =
+document.querySelector(".nav-links");
+
+hamburger.addEventListener("click", () => {
+
+    navLinks.classList.toggle("active");
+
+});
+
+/* SCROLL REVEAL */
+
+const hiddenElements =
+document.querySelectorAll(".hidden");
+
+const observer =
+new IntersectionObserver((entries)=>{
+
+    entries.forEach((entry)=>{
+
+        if(entry.isIntersecting){
+
+            entry.target.classList.add("show");
+
+        }
+
+    });
+
+});
+
+hiddenElements.forEach((el)=>{
+
+    observer.observe(el);
+
+});
+
+</script>
+
+</body>
+</html>
